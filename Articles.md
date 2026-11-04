@@ -8,6 +8,13 @@ layout: default
 
 I've written a number of articles from my own web site, and some that no longer exist. Here's list of everything I've done that I could find (it's nowhere complete at this point, but I'll keep adding older articles as time allows).
 
+## Most Recent
+
+* [SaferAccessors: Making Reflection Faster and (Hopefully) Safer](https://jasonbock.net/articles/SaferAccessors-Making-Reflection-Faster-And-Hopefully-Safer.html)
+* [Iterating Tuples in C#](https://jasonbock.net/articles/Iterating-Tuples-In-CSharp.html)
+* [Adding a RSS Feed](https://jasonbock.net/articles/Adding-A-RSS-Feed.html)
+* [twincitiescodecamp.com is Going Down](https://jasonbock.net/articles/TwinCitiesCodeCamp-Dot-Com-Is-Going-Down.html)
+
 ## Personal
 
 These are random articles I've written. Call it my "blog". It's stuff on software development, music, family ... whatever I wanted to write about. I've recovered most of the articles from the original version of my site, though I trimmed a bunch of articles that were very short and referencing URLs that no longer existed.

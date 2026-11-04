@@ -6,6 +6,8 @@ layout: default
 
 # Articles - 2026
 
+* November
+  * [SaferAccessors: Making Reflection Faster and (Hopefully) Safer](./articles/SaferAccessors-Making-Reflection-Faster-And-Hopefully-Safer.html) - 11.04.2026 09:07 AM CST
 * September
   * [Iterating Tuples in C#](./articles/Iterating-Tuples-In-CSharp.html) - 09.21.2026 11:09:41 PM CST
   * [Adding a RSS Feed](./articles/Adding-A-RSS-Feed.html) - 09.01.2026 11:31:00 AM CST

@@ -4,7 +4,12 @@
     <title>Jason Bock's Web Site</title>
     <link>https://jasonbock.net</link>
     <description>Jason Bock's web site</description>
-    <pubDate>Tue, 01 Sep 2026 11:31:00 AM CST</pubDate>
+    <pubDate>Wed, 04 Nov 2026 09:07:00 AM CST</pubDate>
+    <item>
+      <title>SaferAccessors: Making Reflection Faster and (Hopefully) Safer</title>
+      <link>https://jasonbock.net/articles/SaferAccessors-Making-Reflection-Faster-And-Hopefully-Safer.html</link>
+      <description>SaferAccessors: Making Reflection Faster and (Hopefully) Safer</description>
+    </item>
     <item>
       <title>Iterating Tuples in C#</title>
       <link>https://jasonbock.net/articles/Iterating-Tuples-In-CSharp.html</link>
@@ -19,11 +24,6 @@
       <title>twincitiescodecamp.com is Going Down</title>
       <link>https://jasonbock.net/articles/TwinCitiesCodeCamp-Dot-Com-Is-Going-Down.html</link>
       <description>twincitiescodecamp.com is Going Down</description>
-    </item>
-    <item>
-      <title>More Articles Coming</title>
-      <link>https://jasonbock.net/articles/More-Articles-Coming.html</link>
-      <description>More Articles Coming</description>
     </item>
   </channel>
 </rss>
