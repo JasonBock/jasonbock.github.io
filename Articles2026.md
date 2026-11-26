@@ -7,6 +7,7 @@ layout: default
 # Articles - 2026
 
 * November
+  * [How Many Code Camps Are Left?](./articles/How-Many-Code-Camps-Are-Left.html) - 11.26.2026 08:41 AM CST
   * [SaferAccessors: Making Reflection Faster and (Hopefully) Safer](./articles/SaferAccessors-Making-Reflection-Faster-And-Hopefully-Safer.html) - 11.04.2026 09:07 AM CST
 * September
   * [Iterating Tuples in C#](./articles/Iterating-Tuples-In-CSharp.html) - 09.21.2026 11:09:41 PM CST

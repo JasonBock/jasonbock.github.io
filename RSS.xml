@@ -4,7 +4,12 @@
     <title>Jason Bock's Web Site</title>
     <link>https://jasonbock.net</link>
     <description>Jason Bock's web site</description>
-    <pubDate>Wed, 04 Nov 2026 09:07:00 AM CST</pubDate>
+    <pubDate>Thu, 26 Nov 2026 08:41:00 AM CST</pubDate>
+    <item>
+      <title>How Many Code Camps Are Left?</title>
+      <link>https://jasonbock.net/articles/How-Many-Code-Camps-Are-Left.html</link>
+      <description>How Many Code Camps Are Left?</description>
+    </item>
     <item>
       <title>SaferAccessors: Making Reflection Faster and (Hopefully) Safer</title>
       <link>https://jasonbock.net/articles/SaferAccessors-Making-Reflection-Faster-And-Hopefully-Safer.html</link>
@@ -19,11 +24,6 @@
       <title>Adding a RSS Feed</title>
       <link>https://jasonbock.net/articles/Adding-A-RSS-Feed.html</link>
       <description>Adding a RSS Feed</description>
-    </item>
-    <item>
-      <title>twincitiescodecamp.com is Going Down</title>
-      <link>https://jasonbock.net/articles/TwinCitiesCodeCamp-Dot-Com-Is-Going-Down.html</link>
-      <description>twincitiescodecamp.com is Going Down</description>
     </item>
   </channel>
 </rss>
